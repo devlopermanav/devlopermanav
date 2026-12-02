@@ -1,14 +1,14 @@
 # 💫 Hi 👋, I'm Manav Devloper
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+**A passionate Cloud Engineer || DevOps Engineer || **
 
 Email Me 👉 ✉️ **mbtech141@gmail.com** . 😊😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
+- 🔭 **I’m currently working on:** Launcher and Music Player
+- 🌱 **I’m currently learning:** Python
+- 👯 **I’m looking to collaborate on:** Secrtly 
+- 🤔 **I’m looking for help with:** Soon as playstore 
 - 💬 **Ask me about:**  Tech Support
-- 📫 **How to reach me:** Enter your email here
+- 📫 **How to reach me:** mbtech141@gmail.com
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 
